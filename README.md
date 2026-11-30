@@ -2,7 +2,7 @@
 # Linear Regression : Cancer Diagnosis Predictions
 
 ## Project Overview
-
+Using model, determine whether cell is malignant or benign. 
 
 
 
